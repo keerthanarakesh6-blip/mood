@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Mood Today</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>How are you feeling today?</h1>
+        
+        <div class="mood-selector">
+            <button onclick="updateMood('Happy')">😊 Happy</button>
+            <button onclick="updateMood('Tired')">😴 Tired</button>
+            <button onclick="updateMood('Creative')">🎨 Creative</button>
+            <button onclick="updateMood('Chill')">🌊 Chill</button>
+            <button onclick="updateMood('Sad')">😢 Sad</button>
+            <button onclick="updateMood('Motivated')">🔥 Motivated</button>
+        </div>
+
+        <div id="display-area">
+            <div id="mood-emoji" class="animated-emoji">✨</div> <h2 id="current-mood">Select your mood</h2>
+            <p id="quote"></p> <div id="mood-image-container"></div> </div>
+
+        <div class="history">
+            <h3>Mood History</h3> <ul id="history-list"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
